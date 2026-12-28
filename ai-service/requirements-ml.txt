@@ -1,0 +1,3 @@
+# Optional local HuggingFace ML stack (if not using Ollama for bge-m3 embeddings / reranker)
+sentence-transformers>=3.3.0
+torch>=2.4.0
